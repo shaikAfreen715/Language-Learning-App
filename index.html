@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Language Learning App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>🌍 Language Learning App</h2>
+
+    <div class="card">
+        <div id="word"></div>
+        <div id="meaning">Click Show Answer</div>
+    </div>
+
+    <button class="show" onclick="showMeaning()">Show Answer</button><br>
+    <button class="nav" onclick="prevCard()">Previous</button>
+    <button class="nav" onclick="nextCard()">Next</button>
+    <button class="delete" onclick="deleteCard()">Delete</button>
+
+    <div class="progress" id="progress"></div>
+
+    <hr>
+
+    <h4>Add New Word</h4>
+    <input type="text" id="newWord" placeholder="Enter Word">
+    <input type="text" id="newMeaning" placeholder="Enter Meaning">
+    <button class="add" onclick="addCard()">Add</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
